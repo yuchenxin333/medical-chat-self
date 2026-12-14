@@ -1,0 +1,19 @@
+# 绝对不能上传的密钥文件
+.env
+**/.env
+
+# Python 虚拟环境与缓存
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# 前端依赖与打包产物
+node_modules/
+**/node_modules/
+frontend/dist/
+
+# Mac 系统隐藏文件
+.DS_Store
+**/.DS_Store
